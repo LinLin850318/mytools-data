@@ -1,1 +1,16 @@
-{"urls": ["https://8221ba610894c7.app.lhr.life"], "updatedAt": 1798465981}
+{
+  "urls": [
+    "https://8221ba610894c7.app.lhr.life"
+  ],
+  "updatedAt": 1798465981,
+  "fusionSession": {
+    "configured": false,
+    "emailMasked": "",
+    "hasRefreshToken": false,
+    "source": null,
+    "remainingSeconds": -1,
+    "expiresAt": null,
+    "updatedAt": null
+  },
+  "fusionKeepaliveAt": 1798466241
+}
