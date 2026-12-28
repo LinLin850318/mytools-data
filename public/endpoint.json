@@ -2,5 +2,15 @@
   "urls": [
     "https://d970be2058b657.app.lhr.life"
   ],
-  "updatedAt": 1798468909
+  "updatedAt": 1798465981,
+  "fusionSession": {
+    "configured": false,
+    "emailMasked": "",
+    "hasRefreshToken": false,
+    "source": null,
+    "remainingSeconds": -1,
+    "expiresAt": null,
+    "updatedAt": null
+  },
+  "fusionKeepaliveAt": 1798468951
 }
