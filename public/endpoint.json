@@ -1,7 +1,11 @@
 {
-  "urls": [],
-  "allUrls": [],
-  "updatedAt": 1798494315,
+  "urls": [
+    "https://fa32883bd8eb92.app.lhr.life"
+  ],
+  "allUrls": [
+    "https://fa32883bd8eb92.app.lhr.life"
+  ],
+  "updatedAt": 1798494321,
   "fusionSession": {
     "configured": false,
     "emailMasked": "",
