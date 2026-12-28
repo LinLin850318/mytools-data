@@ -1,0 +1,22 @@
+name: FusionUpdater 24h 云端保活
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: 探测并保活 FusionUpdater 共享会话
+        run: |
+          BASE="https://skcts.top/opupdate-api/api"
+          UA="Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Mobile Safari/537.36"
+          echo "== sessionStatus =="
+          curl -fsS -m 20 -A "$UA" "$BASE?action=sessionStatus" || true
+          echo ""
+          echo "== refresh session via deviceDetail probe =="
+          curl -fsS -m 30 -A "$UA" "$BASE?action=deviceDetail&model=PLG110&name=OPPO%20Find%20X9%20Pro&kind=coloros" | head -c 400 || true
+          echo ""
