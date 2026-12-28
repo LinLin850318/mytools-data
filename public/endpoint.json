@@ -5,7 +5,7 @@
   "allUrls": [
     "https://b0288d56dbbd29.app.lhr.life"
   ],
-  "updatedAt": 1798465600,
+  "updatedAt": 1798465610,
   "fusionSession": {
     "configured": false,
     "emailMasked": "",
@@ -15,5 +15,5 @@
     "expiresAt": null,
     "updatedAt": null
   },
-  "fusionKeepaliveAt": 1798465583
+  "fusionKeepaliveAt": 1798465963
 }
