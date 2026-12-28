@@ -1,1 +1,13 @@
-{"urls": [], "updatedAt": 0}
+{
+  "urls": [],
+  "fusionSession": {
+    "configured": false,
+    "emailMasked": "",
+    "hasRefreshToken": false,
+    "source": null,
+    "remainingSeconds": -1,
+    "expiresAt": null,
+    "updatedAt": null
+  },
+  "fusionKeepaliveAt": 1798465583
+}
