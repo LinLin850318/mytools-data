@@ -1,19 +1,14 @@
 {
-  "urls": [
-    "https://56df6973abddb1.app.lhr.life"
-  ],
-  "allUrls": [
-    "https://56df6973abddb1.app.lhr.life"
-  ],
-  "updatedAt": 1798550305,
-  "fusionSession": {
-    "configured": false,
-    "emailMasked": "",
-    "hasRefreshToken": false,
-    "source": null,
-    "remainingSeconds": -1,
-    "expiresAt": null,
-    "updatedAt": null
+  "mode": "static",
+  "urls": [],
+  "static": {
+    "stats": "https://raw.githubusercontent.com/LinLin850318/mytools-data/main/public/stats.json",
+    "auth": "https://raw.githubusercontent.com/LinLin850318/mytools-data/main/public/auth.json",
+    "netdisk": "https://raw.githubusercontent.com/LinLin850318/mytools-data/main/public/netdisk.json",
+    "productart": "https://raw.githubusercontent.com/LinLin850318/mytools-data/main/public/productart.json",
+    "fusionKeepalive": "https://raw.githubusercontent.com/LinLin850318/mytools-data/main/public/fusion_keepalive.json"
   },
-  "fusionKeepaliveAt": 1798550279
+  "lastLive": "https://56df6973abddb1.app.lhr.life",
+  "updatedAt": "2026-12-29T21:20:00+08:00",
+  "note": "纯静态托管 + 第三方存储：无常驻服务，APP 与网页读取上述只读快照；需要写操作（绑定验证器、网盘增删、实时心跳）时再在电脑上跑凭据仓 server/。"
 }
